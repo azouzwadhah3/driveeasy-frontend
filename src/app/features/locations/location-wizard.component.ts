@@ -136,19 +136,19 @@ import { Client, EligibiliteResponse, SimulationResponse, Vehicule } from '../..
   styles: [`
     .steps-bar { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
     .step { display: flex; align-items: center; gap: 0.4rem; color: var(--muted); font-weight: 600; font-size: 0.88rem;
-      span { width: 24px; height: 24px; border-radius: 50%; background: #27272a; color: #e4e4e7; display: grid; place-items: center; font-size: 0.78rem; }
+      span { width: 24px; height: 24px; border-radius: 0; background: #27272a; color: #e4e4e7; display: grid; place-items: center; font-size: 0.78rem; }
       &.active { color: var(--primary); span { background: var(--primary); color: #fff; } }
       &.done { color: var(--success); span { background: var(--success); color: #fff; } }
     }
     .wizard-actions { display: flex; gap: 0.75rem; margin-top: 1.25rem; }
     .vehicule-picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.85rem; }
     .pick-card {
-      border: 1px solid var(--border-strong); background: #141418; border-radius: 10px; padding: 0.9rem; cursor: pointer;
+      border: 1px solid var(--border-strong); background: #141418; border-radius: 0; padding: 0.9rem; cursor: pointer;
       display: flex; flex-direction: column; gap: 0.3rem;
       &.selected { border-color: var(--primary); background: rgba(249, 115, 22, 0.1); }
       .price { font-weight: 800; color: var(--primary); margin-top: 0.25rem; }
     }
-    .summary-box { background: #18181b; border: 1px solid var(--border); padding: 1rem; border-radius: 8px;
+    .summary-box { background: #18181b; border: 1px solid var(--border); padding: 1rem; border-radius: 0;
       .total { font-size: 1.25rem; font-weight: 800; color: var(--primary); margin-bottom: 0; }
     }
   `]

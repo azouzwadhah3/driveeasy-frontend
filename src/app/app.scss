@@ -1,4 +1,4 @@
-.layout {
+﻿.layout {
   display: flex;
   min-height: 100vh;
 }
@@ -9,7 +9,7 @@
   position: sticky;
   top: 1rem;
   margin: 1rem 1rem 1rem 0;
-  border-radius: 18px;
+  border-radius: 0;
   background: rgba(15, 15, 20, 0.68);
   backdrop-filter: blur(22px) saturate(160%);
   -webkit-backdrop-filter: blur(22px) saturate(160%);
@@ -52,7 +52,7 @@
     max-height: 82px;
     object-fit: cover;
     object-position: center;
-    border-radius: 10px;
+    border-radius: 0;
     mix-blend-mode: lighten;
     filter: contrast(1.08);
   }
@@ -79,7 +79,7 @@
     align-items: center;
     gap: 0.7rem;
     padding: 0.65rem 0.85rem;
-    border-radius: 10px;
+    border-radius: 0;
     font-size: 0.88rem;
     font-weight: 500;
     color: #a1a1aa;
@@ -121,7 +121,7 @@
   .avatar {
     width: 34px;
     height: 34px;
-    border-radius: 999px;
+    border-radius: 0;
     background: rgba(24, 24, 29, 0.9);
     border: 1px solid rgba(249, 115, 22, 0.4);
     display: grid;
@@ -144,18 +144,19 @@
 }
 
 .topbar {
-  height: 54px;
-  margin: 1rem 2rem 0;
-  border-radius: 14px;
+  width: fit-content;
+  align-self: flex-end;
+  margin: 1rem 2rem 0 auto;
+  border-radius: 0;
   background: rgba(15, 15, 20, 0.62);
   backdrop-filter: blur(20px) saturate(150%);
   -webkit-backdrop-filter: blur(20px) saturate(150%);
   border: 1px solid rgba(255, 255, 255, 0.08);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  padding: 0 1.25rem;
+  padding: 0.25rem;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   position: sticky;
   top: 1rem;
   z-index: 10;
@@ -170,7 +171,7 @@
 .ghost-nav-toggle {
   width: 32px;
   height: 32px;
-  border-radius: 8px;
+  border-radius: 0;
   border: 1px solid transparent;
   background: transparent;
   color: var(--muted);
@@ -199,12 +200,12 @@
   color: #e4e4e7;
   background: rgba(24, 24, 29, 0.8);
   padding: 0.28rem 0.75rem;
-  border-radius: 999px;
+  border-radius: 0;
   border: 1px solid var(--border-strong);
   .dot {
     width: 7px;
     height: 7px;
-    border-radius: 50%;
+    border-radius: 0;
     background: #f97316;
     box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.25), 0 0 10px rgba(249, 115, 22, 0.6);
   }
@@ -234,6 +235,7 @@
   }
   .sidebar-inner { width: 100%; }
   .sidebar.collapsed { height: 0; width: 0; margin: 0; border-width: 0; }
-  .topbar { margin: 0.75rem 1rem 0; padding: 0 1rem; }
+  .topbar { margin: 0.75rem 1rem 0 auto; padding: 0.25rem; }
   .content { padding: 1.15rem 1rem; }
 }
+

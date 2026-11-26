@@ -291,7 +291,7 @@ import { LocationItem, Statistiques } from '../../core/models/driveeasy.models';
       text-transform: uppercase;
       letter-spacing: 0.08em;
       padding: 0.22rem 0.6rem;
-      border-radius: 999px;
+      border-radius: 0;
       background: rgba(249, 115, 22, 0.15);
       border: 1px solid rgba(249, 115, 22, 0.35);
       color: #fdba74;
@@ -310,7 +310,7 @@ import { LocationItem, Statistiques } from '../../core/models/driveeasy.models';
       position: absolute;
       width: 110px;
       height: 110px;
-      border-radius: 50%;
+      border-radius: 0;
       background: radial-gradient(circle at 30% 30%, #fdba74, #f97316 55%, #7c2d12 100%);
       filter: blur(18px);
       opacity: 0.55;
@@ -320,7 +320,7 @@ import { LocationItem, Statistiques } from '../../core/models/driveeasy.models';
       position: relative;
       width: 100%;
       padding: 1.1rem;
-      border-radius: 16px;
+      border-radius: 0;
       background: linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.03));
       backdrop-filter: blur(18px) saturate(160%);
       -webkit-backdrop-filter: blur(18px) saturate(160%);
@@ -365,12 +365,12 @@ import { LocationItem, Statistiques } from '../../core/models/driveeasy.models';
     .bento-wireframe { grid-column: span 5; }
     .wire-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; }
     .wire-dots { display: flex; gap: 5px;
-      i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.16); display: block; }
+      i { width: 7px; height: 7px; border-radius: 0; background: rgba(255, 255, 255, 0.16); display: block; }
     }
     .bento-wireframe h3 { margin: 0 0 0.85rem; font-size: 1.05rem; }
     .wireframe-canvas {
       border: 1px dashed rgba(255, 255, 255, 0.14);
-      border-radius: 12px;
+      border-radius: 0;
       padding: 0.9rem;
       background: rgba(9, 9, 11, 0.55);
       display: flex;
@@ -382,19 +382,19 @@ import { LocationItem, Statistiques } from '../../core/models/driveeasy.models';
       align-items: center;
       gap: 0.65rem;
       padding: 0.55rem 0.75rem;
-      border-radius: 9px;
+      border-radius: 0;
       border: 1px solid rgba(249, 115, 22, 0.35);
       background: rgba(249, 115, 22, 0.08);
       strong { display: block; font-size: 0.82rem; }
       small { font-size: 0.7rem; color: var(--muted); }
-      .node-dot { width: 8px; height: 8px; border-radius: 50%; background: #f97316; box-shadow: 0 0 8px #f97316; }
-      .wire-chip { margin-left: auto; font-size: 0.68rem; font-weight: 700; color: #34d399; background: rgba(16, 185, 129, 0.12); padding: 0.15rem 0.45rem; border-radius: 6px; }
+      .node-dot { width: 8px; height: 8px; border-radius: 0; background: #f97316; box-shadow: 0 0 8px #f97316; }
+      .wire-chip { margin-left: auto; font-size: 0.68rem; font-weight: 700; color: #34d399; background: rgba(16, 185, 129, 0.12); padding: 0.15rem 0.45rem; border-radius: 0; }
     }
     .wire-connector { width: 1px; height: 12px; background: rgba(255, 255, 255, 0.2); margin: 0 auto; }
     .wire-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; }
     .wire-mini {
       border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 8px;
+      border-radius: 0;
       padding: 0.45rem;
       text-align: center;
       background: rgba(255, 255, 255, 0.02);
@@ -403,7 +403,7 @@ import { LocationItem, Statistiques } from '../../core/models/driveeasy.models';
       &.highlight { border-color: rgba(249, 115, 22, 0.4); color: #fdba74; }
     }
     .wire-skeleton { display: flex; flex-direction: column; gap: 0.35rem; padding-top: 0.25rem; }
-    .skel-bar { height: 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.06);
+    .skel-bar { height: 6px; border-radius: 0; background: rgba(255, 255, 255, 0.06);
       &.w80 { width: 80%; }
       &.w55 { width: 55%; }
     }
@@ -413,8 +413,8 @@ import { LocationItem, Statistiques } from '../../core/models/driveeasy.models';
     .bento-analytics h3 { margin: 0 0 1rem; font-size: 1.02rem; }
     .bar-group { display: flex; flex-direction: column; gap: 0.85rem; }
     .bar-row { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.83rem; color: var(--text-secondary); }
-    .track { height: 9px; background: #27272a; border-radius: 999px; overflow: hidden; }
-    .fill { height: 100%; border-radius: 999px; transition: width 0.4s ease; }
+    .track { height: 9px; background: #27272a; border-radius: 0; overflow: hidden; }
+    .fill { height: 100%; border-radius: 0; transition: width 0.4s ease; }
     .bg-success { background: var(--success); }
     .bg-primary { background: var(--primary); }
     .bg-warning { background: var(--warning); }
